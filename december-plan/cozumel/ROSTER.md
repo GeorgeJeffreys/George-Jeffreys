@@ -87,3 +87,10 @@ Totals: 23â€“24 participants after Tim Zhao dropped out (9 Nov), made up of 19â€
 30 Nov: Ted Price IN (George): certified, already Advanced + Enriched Air, no computer. Count now 23 divers + George (20 OW, 3 certified: Josh, Juan, Ted); 24 people fit the 13 rooms. SENT Doug (message 1a229f7b2e802b09): add Ted to final invoice; Dina hasn't received her eLearning code, please resend. Single-room requester still unnamed (not mentioned to Doug).
 
 30 Nov (George): reduce Hotel Plaza to 12 rooms (24 people, all sharing); saves USD 474 (3 x 70 + 3 x 88). HOLD for the next Doug email, sent only once George has the cash to pay the balance (do not contact Doug before then). Final invoice B-GO-121326 balance USD 14,722 due 30 Nov; George paying when diver payments are in.
+
+30 Nov (George): Teddy Carnes OUT. Now 22 divers + George (19 OW, 3 certified). Kibler loses his roommate. 23 people = 11 twins + 1 single = 12 rooms, so the 12-room change still works.
+NEXT DOUG EMAIL (held until George has the cash; do not send before):
+1. Reduce Hotel Plaza to 12 rooms (-USD 474).
+2. Teddy Carnes has dropped out: remove one Open Water course, extra 2 days and computer days from the final invoice (19 OW, not 20).
+3. Teddy's PADI eLearning code: has it been claimed? If not, can it be cancelled/credited (USD 210)?
+4. Then confirm the revised balance and pay.
