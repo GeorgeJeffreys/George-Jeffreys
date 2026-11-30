@@ -85,3 +85,5 @@ Totals: 23â€“24 participants after Tim Zhao dropped out (9 Nov), made up of 19â€
 23 Nov 19:46: Doug confirmed eLearning payment received and codes sent to all; 5 of 21 registered (see replies/blue-note-2026-11-23.md). Final invoice coming soon. Nudge to the 16 not yet registered is with George (WhatsApp group suggested).
 
 30 Nov: Ted Price IN (George): certified, already Advanced + Enriched Air, no computer. Count now 23 divers + George (20 OW, 3 certified: Josh, Juan, Ted); 24 people fit the 13 rooms. SENT Doug (message 1a229f7b2e802b09): add Ted to final invoice; Dina hasn't received her eLearning code, please resend. Single-room requester still unnamed (not mentioned to Doug).
+
+30 Nov (George): reduce Hotel Plaza to 12 rooms (24 people, all sharing); saves USD 474 (3 x 70 + 3 x 88). HOLD for the next Doug email, sent only once George has the cash to pay the balance (do not contact Doug before then). Final invoice B-GO-121326 balance USD 14,722 due 30 Nov; George paying when diver payments are in.
