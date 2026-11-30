@@ -83,3 +83,5 @@ Totals: 23â€“24 participants after Tim Zhao dropped out (9 Nov), made up of 19â€
 
 23 Nov: SENT Doug (message 1a209610972204e1) asking him to confirm the $4,410 eLearning payment arrived and the codes have gone to students, and for the final-total invoice. Nothing from Doug since 17 Nov ("first deposit arrived"). Sheet "eLearning finished?" column empty for all.
 23 Nov 19:46: Doug confirmed eLearning payment received and codes sent to all; 5 of 21 registered (see replies/blue-note-2026-11-23.md). Final invoice coming soon. Nudge to the 16 not yet registered is with George (WhatsApp group suggested).
+
+30 Nov: Ted Price IN (George): certified, already Advanced + Enriched Air, no computer. Count now 23 divers + George (20 OW, 3 certified: Josh, Juan, Ted); 24 people fit the 13 rooms. SENT Doug (message 1a229f7b2e802b09): add Ted to final invoice; Dina hasn't received her eLearning code, please resend. Single-room requester still unnamed (not mentioned to Doug).
