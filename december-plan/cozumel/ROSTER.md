@@ -96,3 +96,6 @@ NEXT DOUG EMAIL (held until George has the cash; do not send before):
 4. Then confirm the revised balance and pay.
 
 3 Dec (George: "Send Doug"): SENT Doug (message 1a23ccb869bf1aa6): gear sizes for all 22 divers; Teddy out (remove course, extra 2 days, computer days; credit his unredeemed eLearning code); 12 rooms not 13; asked for the revised invoice; payment "once I have it" (no date). Draft deleted. Next: Doug's revised invoice -> George to pay (about USD 13,378 expected).
+
+3 Dec 17:21 UTC, Doug (message 1a23ced8a3c40506): revised invoice coming this evening with 12 rooms and Teddy removed; Teddy's eLearning cancelled and will be credited. Thanks for sizes; many have now started eLearning.
+3 Dec 19:42 diver sheet: Juan filled flights (arrives CUN Sat 12 Dec 22:31, AM552; leaves Sat 19 Dec 11:20, Y4 3938) and marked dive computer = Y (certified, USD 10/day). Check the revised invoice includes his computer days.
