@@ -61,3 +61,7 @@ Next: compare when Alain replies. Naama Bay Hotel at or under about 140 a room k
 - Aga, 2 Dec 09:55 (message 1a2362e01fa5b38e): proposes confirming 4 twins now and holding 4 more "for a few more days", then releasing unconfirmed rooms; after that, ask her for availability as people sign up. Asks "Does this sound fair?" Confirming 4 twins = 8 x EUR 240 = EUR 1,920; 50% non-refundable deposit EUR 960 within 3 days of confirmation; balance EUR 960 by ~20 Dec. NEEDS GEORGE before replying.
 
 2 Dec 18:20 UTC (George: "Yes to Aga"): SENT Aga (message 1a237f6604de4e2e): accepted; please confirm the 4 twin rooms, thanks for holding the other 4, asked for the release date of the held 4, asked for deposit details. Commits George to 4 twins (EUR 1,920; 50% = EUR 960 non-refundable deposit within 3 days of confirmation; balance 2 weeks before arrival). Next: Aga's confirmation + deposit details come to George for payment.
+
+3 Dec 08:24 UTC, Aga (message 1a23b01232b2418e): will confirm 4 POOL VIEW twins and hold 4 BACK VIEW twins until 10 Dec 2026. Asks: keep continental breakfast or upgrade to premium? Add half-board (dinner) supplement? Then she sends booking confirmation + deposit details.
+Reply DRAFTED for George (Gmail draft r9012670414027983272, not sent): continental breakfast, no half-board, please send confirmation + deposit details.
+Sign-up deadline for the 4 held rooms: Thu 10 Dec.
