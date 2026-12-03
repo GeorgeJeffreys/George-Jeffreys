@@ -65,3 +65,6 @@ Next: compare when Alain replies. Naama Bay Hotel at or under about 140 a room k
 3 Dec 08:24 UTC, Aga (message 1a23b01232b2418e): will confirm 4 POOL VIEW twins and hold 4 BACK VIEW twins until 10 Dec 2026. Asks: keep continental breakfast or upgrade to premium? Add half-board (dinner) supplement? Then she sends booking confirmation + deposit details.
 Reply DRAFTED for George (Gmail draft r9012670414027983272, not sent): continental breakfast, no half-board, please send confirmation + deposit details.
 Sign-up deadline for the 4 held rooms: Thu 10 Dec.
+
+3 Dec (George): no co-leader; 6 paying (3 Open Water, 3 certified) + George = 7 people = 3 twins + 1 single (George, single supplement EUR 130 for the stay, Oct quote). Old meal-plan draft deleted; NEW Gmail draft r6010693654239245199 (not sent): 3 twins + 1 single of the 4 pool-view rooms, price the single; continental breakfast, no half-board; send confirmation + deposit details.
+Economics at 6 (3/3), hand check, EUR 1 = USD 1.1465: participants net +345 (beginner) / +210 (certified) -> +1,665; George's room with single supplement ~424, diving 565, Thistlegorm 160 -> +516; less George's Egypt flights (~567, paid) -> about -50. Break-even; each extra sign-up adds 210-345.
