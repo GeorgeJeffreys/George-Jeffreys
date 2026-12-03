@@ -94,3 +94,5 @@ NEXT DOUG EMAIL (held until George has the cash; do not send before):
 2. Teddy Carnes has dropped out: remove one Open Water course, extra 2 days and computer days from the final invoice (19 OW, not 20).
 3. Teddy's PADI eLearning code: has it been claimed? If not, can it be cancelled/credited (USD 210)?
 4. Then confirm the revised balance and pay.
+
+3 Dec (George: "Send Doug"): SENT Doug (message 1a23ccb869bf1aa6): gear sizes for all 22 divers; Teddy out (remove course, extra 2 days, computer days; credit his unredeemed eLearning code); 12 rooms not 13; asked for the revised invoice; payment "once I have it" (no date). Draft deleted. Next: Doug's revised invoice -> George to pay (about USD 13,378 expected).
