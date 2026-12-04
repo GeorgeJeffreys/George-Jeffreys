@@ -99,3 +99,8 @@ NEXT DOUG EMAIL (held until George has the cash; do not send before):
 
 3 Dec 17:21 UTC, Doug (message 1a23ced8a3c40506): revised invoice coming this evening with 12 rooms and Teddy removed; Teddy's eLearning cancelled and will be credited. Thanks for sizes; many have now started eLearning.
 3 Dec 19:42 diver sheet: Juan filled flights (arrives CUN Sat 12 Dec 22:31, AM552; leaves Sat 19 Dec 11:20, Y4 3938) and marked dive computer = Y (certified, USD 10/day). Check the revised invoice includes his computer days.
+
+4 Dec (George): pay the invoice as issued (USD 12,948; not querying the eLearning credit line). Rooming: boys together, girls together; George with Erin.
+SENT Doug (message 1a241ea374cc2e66): will pay the revised invoice by end of today; rooming list:
+1 George & Erin | 2 Adarsh & Spencer | 3 Alec & Alex | 4 Chris & Justin | 5 Jack & Joe | 6 Kibler & Nicholas | 7 Josh & Ted | 8 Juan & Kedar | 9 Dina & Meghal | 10 Ellie & Mallika | 11 Lucia & Emma | 12 Theeba (single).
+Note: Kedar and Theeba had asked to room together (split under the boys/girls rule); Juan and Kedar both arrive via Cancun on Sat 12 Dec.
