@@ -106,3 +106,6 @@ SENT Doug (message 1a241ea374cc2e66): will pay the revised invoice by end of tod
 Note: Kedar and Theeba had asked to room together (split under the boys/girls rule); Juan and Kedar both arrive via Cancun on Sat 12 Dec.
 4 Dec (George): Kedar & Theeba are a couple; Ted asked for the single. SENT Doug corrected rooming list:
 1 George & Erin | 2 Adarsh & Spencer | 3 Alec & Alex | 4 Chris & Justin | 5 Jack & Joe | 6 Kibler & Nicholas | 7 Josh & Juan | 8 Kedar & Theeba | 9 Dina & Meghal | 10 Ellie & Mallika | 11 Lucia & Emma | 12 Ted (single; he is the single-room requester).
+4 Dec (George): Adarsh Suresh OUT (deposit kept, as with Teddy). Now 21 divers + George: 18 OW, 3 certified. 11 rooms: Spencer shares with Ted (Ted gives up the single). 
+DRAFTED for Doug, NOT SENT (Gmail draft r-8758574377031441558; George: hold in case anything else changes): apology for many emails; remove Adarsh's course, extra 2 days, computer days; cancel/credit his eLearning if unredeemed; 11 rooms; final rooming list; pay immediately on receipt; thanks for patience and flexibility.
+Expected new balance about USD 11,604 (12,948 - 400 - 240 - 20 computer - 210 eLearning - 474 room), if Doug repeats his eLearning credit pattern it may differ.
