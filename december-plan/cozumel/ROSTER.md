@@ -111,3 +111,4 @@ DRAFTED for Doug, NOT SENT (Gmail draft r-8758574377031441558; George: hold in c
 Expected new balance about USD 11,604 (12,948 - 400 - 240 - 20 computer - 210 eLearning - 474 room), if Doug repeats his eLearning credit pattern it may differ.
 4 Dec 16:55 UTC, Doug (message 1a241fb85367580f): what time do we arrive? He can come to the hotel late afternoon / early evening of Sun 13 Dec to brief the group on the course and diving schedule.
 Held Doug draft REPLACED (new Gmail draft, reply to that message; still NOT SENT): same Adarsh/11-room content + "most land CZM ~2:30-4pm, a few arrive Sat 12 via Cancun; briefing at the hotel at 6pm would be perfect".
+4 Dec (George: "Email Doug"): SENT the held Doug email (Adarsh out, 11 rooms, final rooming list, 6pm briefing on 13 Dec, pay on receipt, thanks). Draft deleted. Next: Doug's updated invoice -> George pays immediately (about USD 11,600 expected).
