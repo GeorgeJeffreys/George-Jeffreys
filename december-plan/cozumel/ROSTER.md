@@ -104,3 +104,5 @@ NEXT DOUG EMAIL (held until George has the cash; do not send before):
 SENT Doug (message 1a241ea374cc2e66): will pay the revised invoice by end of today; rooming list:
 1 George & Erin | 2 Adarsh & Spencer | 3 Alec & Alex | 4 Chris & Justin | 5 Jack & Joe | 6 Kibler & Nicholas | 7 Josh & Ted | 8 Juan & Kedar | 9 Dina & Meghal | 10 Ellie & Mallika | 11 Lucia & Emma | 12 Theeba (single).
 Note: Kedar and Theeba had asked to room together (split under the boys/girls rule); Juan and Kedar both arrive via Cancun on Sat 12 Dec.
+4 Dec (George): Kedar & Theeba are a couple; Ted asked for the single. SENT Doug corrected rooming list:
+1 George & Erin | 2 Adarsh & Spencer | 3 Alec & Alex | 4 Chris & Justin | 5 Jack & Joe | 6 Kibler & Nicholas | 7 Josh & Juan | 8 Kedar & Theeba | 9 Dina & Meghal | 10 Ellie & Mallika | 11 Lucia & Emma | 12 Ted (single; he is the single-room requester).
