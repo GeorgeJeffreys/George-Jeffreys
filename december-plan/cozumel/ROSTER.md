@@ -109,3 +109,5 @@ Note: Kedar and Theeba had asked to room together (split under the boys/girls ru
 4 Dec (George): Adarsh Suresh OUT (deposit kept, as with Teddy). Now 21 divers + George: 18 OW, 3 certified. 11 rooms: Spencer shares with Ted (Ted gives up the single). 
 DRAFTED for Doug, NOT SENT (Gmail draft r-8758574377031441558; George: hold in case anything else changes): apology for many emails; remove Adarsh's course, extra 2 days, computer days; cancel/credit his eLearning if unredeemed; 11 rooms; final rooming list; pay immediately on receipt; thanks for patience and flexibility.
 Expected new balance about USD 11,604 (12,948 - 400 - 240 - 20 computer - 210 eLearning - 474 room), if Doug repeats his eLearning credit pattern it may differ.
+4 Dec 16:55 UTC, Doug (message 1a241fb85367580f): what time do we arrive? He can come to the hotel late afternoon / early evening of Sun 13 Dec to brief the group on the course and diving schedule.
+Held Doug draft REPLACED (new Gmail draft, reply to that message; still NOT SENT): same Adarsh/11-room content + "most land CZM ~2:30-4pm, a few arrive Sat 12 via Cancun; briefing at the hotel at 6pm would be perfect".
