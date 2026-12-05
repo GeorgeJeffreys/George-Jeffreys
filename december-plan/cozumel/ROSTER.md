@@ -114,3 +114,4 @@ Held Doug draft REPLACED (new Gmail draft, reply to that message; still NOT SENT
 4 Dec (George: "Email Doug"): SENT the held Doug email (Adarsh out, 11 rooms, final rooming list, 6pm briefing on 13 Dec, pay on receipt, thanks). Draft deleted. Next: Doug's updated invoice -> George pays immediately (about USD 11,600 expected).
 4 Dec 22:25 UTC, Doug (message 1a243298b1a3b6e3): Adarsh hadn't registered, so his eLearning comes off; updated invoice this evening; hotel asked to adjust to 11 rooms.
 5 Dec: SENT Doug George's gear: wetsuit, boots, fins, mask (no BCD/regs); 5'10", 76 kg, UK 9 / EU 43 / US 10. Final invoice USD 12,024 still to be paid by George.
+5 Dec (George): final invoice USD 12,024 PAID by George. SENT Doug (message 1a247e740e328d00): balance sent, please confirm receipt.
