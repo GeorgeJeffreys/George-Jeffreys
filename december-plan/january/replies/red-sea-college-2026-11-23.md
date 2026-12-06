@@ -8,3 +8,4 @@ AOW-track diver (AOW Mon-Tue, boats Wed-Thu): 395 + 200 + Wed/Thu gear 70 = 665,
 ## 6 Dec 2026 12:26 UTC, Alain (message 1a24b521f00efe95)
 "Could you please clarify whether the entire trip has been cancelled or if you already have a confirmed number of participants?"
 Reply DRAFTED for George (reply-all, not sent): going ahead; currently 7 incl. George (3 Open Water, 3 certified); sign-ups close Thu 10 Dec; final numbers Fri 11 Dec; dates 3-8 Jan unchanged.
+6 Dec (George): Alain reply HELD until George says (Gmail draft stays unsent).
