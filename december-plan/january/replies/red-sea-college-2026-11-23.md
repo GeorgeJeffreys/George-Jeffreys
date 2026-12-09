@@ -9,3 +9,6 @@ AOW-track diver (AOW Mon-Tue, boats Wed-Thu): 395 + 200 + Wed/Thu gear 70 = 665,
 "Could you please clarify whether the entire trip has been cancelled or if you already have a confirmed number of participants?"
 Reply DRAFTED for George (reply-all, not sent): going ahead; currently 7 incl. George (3 Open Water, 3 certified); sign-ups close Thu 10 Dec; final numbers Fri 11 Dec; dates 3-8 Jan unchanged.
 6 Dec (George): Alain reply HELD until George says (Gmail draft stays unsent).
+
+## 9 Dec - reply sent to Alain
+Apologised for the slow reply and the confusion. Trip going ahead; looks like 8 people including George; still works at that number; sorry it is lower than first said. Final beginner/certified split promised for Fri 11 Dec. Dates unchanged 3-8 Jan. Sent reply-all (sales, Tamer, Kerry in copy).
