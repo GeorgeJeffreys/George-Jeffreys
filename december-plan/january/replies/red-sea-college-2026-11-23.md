@@ -18,3 +18,6 @@ Alain (11:28 UTC): "Thank you Georges, looking forward to hearing from you." Nex
 
 ## 10 Dec - final numbers sent (George)
 Group now 10: 4 beginners (OW Mon-Wed + Thu boat), 3 certified + George (3-day boat package Mon-Wed + Thu boat), 2 certified (AOW Mon-Tue, Wed day boat + Thu boat). Asked Alain for the final invoice; George to pay in full on receipt.
+
+## 10 Dec 16:35 - Alain on payment
+Proposes charging only the OW and AOW eLearning packages in advance (non-refundable once redeemed), balance in cash on arrival. Each course participant to complete the online registration form (redseasales.online/e-learning-registration/) and the attached PADI medical questionnaire; any YES needs a doctor sign-off. Reply DRAFTED (r8579194744511062269, not sent): accept, ask for the 6-eLearning invoice, ask card vs USD cash for the balance.
