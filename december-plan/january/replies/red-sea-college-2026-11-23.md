@@ -15,3 +15,6 @@ Apologised for the slow reply and the confusion. Trip going ahead; looks like 8 
 
 ## 10 Dec - Alain acknowledged
 Alain (11:28 UTC): "Thank you Georges, looking forward to hearing from you." Next: final beginner/certified split due to him Fri 11 Dec.
+
+## 10 Dec - final numbers sent (George)
+Group now 10: 4 beginners (OW Mon-Wed + Thu boat), 3 certified + George (3-day boat package Mon-Wed + Thu boat), 2 certified (AOW Mon-Tue, Wed day boat + Thu boat). Asked Alain for the final invoice; George to pay in full on receipt.

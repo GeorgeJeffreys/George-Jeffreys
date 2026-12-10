@@ -72,3 +72,6 @@ Economics at 6 (3/3), hand check, EUR 1 = USD 1.1465: participants net +345 (beg
 5 Dec (George: "Reply to Aga"): SENT Aga: continental breakfast, no half-board; 7 people = 3 twins + 1 single (George), price the single; send confirmation + deposit details. Old draft deleted.
 
 7 Dec 08:19 UTC, Aga (thread 1a24f966602df7b4, ref CDC-26-1209): BOOKING CONFIRMED: 3 twins + 1 single, continental breakfast, 3-8 Jan (5 nights), airport transfers both ways (flight details TBC). Total EUR 1,810 (single EUR 370). Non-refundable deposit EUR 905 due by Thu 10 Dec 2026; balance EUR 905 due by 20 Dec 2026 (payment links in her email; not copied here). NEEDS GEORGE before 10 Dec (he is weighing not going to Egypt himself; dropping the single first would save EUR 370).
+
+## 10 Dec - change to 5 twins sent (George)
+Group 10 (4 women, 6 men): asked Aga to change CDC-26-1209 to 5 twins, no single; 3-8 Jan, continental breakfast, transfers both ways for 10. Asked for the final invoice; George to pay in full today.
