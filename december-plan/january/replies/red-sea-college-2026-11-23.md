@@ -30,3 +30,6 @@ Now 11: 5 OW beginners, 3 certified + George on boat package, 2 AOW. Accepted Al
 
 ## 11 Dec 12:52 - Alain
 Asks George to fill in and return the attached registration sheet (per diver: activity, surname, first name, nationality, passport no., DOB, email, WhatsApp, certification, logged dives, date of last dive; rows: 5 OW, 2 AOW, 4 boat package). Balance in USD cash on arrival. Good news: group now over 10, so George's 3-day diving package is complimentary.
+
+## 11 Dec ~19:50 UTC - sent (George)
+Thanked Alain for the complimentary package. Asked whether cash is the only option for the balance: happy to pay cash if best for them, but USD is hard to get in Sharm and difficult for the group to travel with; asked about bank transfer before arrival or card at the college. Said the registration sheet follows once everyone's details are in.
