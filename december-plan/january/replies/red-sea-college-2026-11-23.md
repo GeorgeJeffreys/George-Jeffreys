@@ -27,3 +27,6 @@ Now 11: 5 OW beginners, 3 certified + George on boat package, 2 AOW. Accepted Al
 
 ## 11 Dec 09:41 - eLearning invoice R11918 (Elena, sales)
 5 x PADI OW eLearning USD 165 = 825; 2 x AOW eLearning USD 95 = 190; total USD 1,015 (pax "10+1"). eLearning packs sent to each student once payment and student info are received. Balance payable in cash on arrival (USD accepted; local ATMs give only small amounts of EGP). PADI e-materials 100% non-refundable. Payment details not copied here.
+
+## 11 Dec 12:52 - Alain
+Asks George to fill in and return the attached registration sheet (per diver: activity, surname, first name, nationality, passport no., DOB, email, WhatsApp, certification, logged dives, date of last dive; rows: 5 OW, 2 AOW, 4 boat package). Balance in USD cash on arrival. Good news: group now over 10, so George's 3-day diving package is complimentary.
