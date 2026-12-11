@@ -81,3 +81,6 @@ Now 11 (4 women, 7 men). Asked Aga to add a bed: triple / third bed in a twin id
 
 ## 11 Dec 08:21 - Aga: updated booking CDC-26-1209
 5 twins + 1 single, continental breakfast, 3-8 Jan, transfers both ways. One twin space free of charge (leader). No triples at Camel. Total EUR 2,530; non-refundable deposit EUR 1,265 now; balance EUR 1,265 by 20 Dec (payment links in her email, not copied). Released the 2 remaining held back-view rooms.
+
+## 11 Dec ~19:50 UTC - sent (George)
+Thanked Aga for the free space; asked for an updated invoice with a single payment link for the full EUR 2,530, to pay in full now.
