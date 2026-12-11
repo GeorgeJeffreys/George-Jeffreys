@@ -24,3 +24,6 @@ Proposes charging only the OW and AOW eLearning packages in advance (non-refunda
 
 ## 11 Dec - sent (George: one more beginner)
 Now 11: 5 OW beginners, 3 certified + George on boat package, 2 AOW. Accepted Alain's terms: invoice for 7 eLearning packages (5 OW + 2 AOW) paid upfront, balance on arrival; asked card vs USD cash. Said registration link + medical questionnaire go to the group today.
+
+## 11 Dec 09:41 - eLearning invoice R11918 (Elena, sales)
+5 x PADI OW eLearning USD 165 = 825; 2 x AOW eLearning USD 95 = 190; total USD 1,015 (pax "10+1"). eLearning packs sent to each student once payment and student info are received. Balance payable in cash on arrival (USD accepted; local ATMs give only small amounts of EGP). PADI e-materials 100% non-refundable. Payment details not copied here.
