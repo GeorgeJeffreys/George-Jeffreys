@@ -75,3 +75,6 @@ Economics at 6 (3/3), hand check, EUR 1 = USD 1.1465: participants net +345 (beg
 
 ## 10 Dec - change to 5 twins sent (George)
 Group 10 (4 women, 6 men): asked Aga to change CDC-26-1209 to 5 twins, no single; 3-8 Jan, continental breakfast, transfers both ways for 10. Asked for the final invoice; George to pay in full today.
+
+## 11 Dec - sent (George: one more man)
+Now 11 (4 women, 7 men). Asked Aga to add a bed: triple / third bed in a twin ideal, else an extra single. Asked for the final invoice.
