@@ -1,0 +1,29 @@
+# Red Sea Diving College (Alain), 23 Nov 2026 21:35 UTC (message 1a20a562b09f20cd)
+
+- Advanced Open Water, 2 days: USD 395 pp, all included.
+- Wednesday day boat + Thursday boat: USD 200 pp, all included.
+
+AOW-track diver (AOW Mon-Tue, boats Wed-Thu): 395 + 200 + Wed/Thu gear 70 = 665, vs 565 in the certified fee (325 + 100 + 4 days gear 140). Difference USD 100; with 5.5% contingency 106; rounded up to the nearest 50 = +150 (George to choose; posted add-on was +395).
+
+## 6 Dec 2026 12:26 UTC, Alain (message 1a24b521f00efe95)
+"Could you please clarify whether the entire trip has been cancelled or if you already have a confirmed number of participants?"
+Reply DRAFTED for George (reply-all, not sent): going ahead; currently 7 incl. George (3 Open Water, 3 certified); sign-ups close Thu 10 Dec; final numbers Fri 11 Dec; dates 3-8 Jan unchanged.
+6 Dec (George): Alain reply HELD until George says (Gmail draft stays unsent).
+
+## 9 Dec - reply sent to Alain
+Apologised for the slow reply and the confusion. Trip going ahead; looks like 8 people including George; still works at that number; sorry it is lower than first said. Final beginner/certified split promised for Fri 11 Dec. Dates unchanged 3-8 Jan. Sent reply-all (sales, Tamer, Kerry in copy).
+
+## 10 Dec - Alain acknowledged
+Alain (11:28 UTC): "Thank you Georges, looking forward to hearing from you." Next: final beginner/certified split due to him Fri 11 Dec.
+
+## 10 Dec - final numbers sent (George)
+Group now 10: 4 beginners (OW Mon-Wed + Thu boat), 3 certified + George (3-day boat package Mon-Wed + Thu boat), 2 certified (AOW Mon-Tue, Wed day boat + Thu boat). Asked Alain for the final invoice; George to pay in full on receipt.
+
+## 10 Dec 16:35 - Alain on payment
+Proposes charging only the OW and AOW eLearning packages in advance (non-refundable once redeemed), balance in cash on arrival. Each course participant to complete the online registration form (redseasales.online/e-learning-registration/) and the attached PADI medical questionnaire; any YES needs a doctor sign-off. Reply DRAFTED (r8579194744511062269, not sent): accept, ask for the 6-eLearning invoice, ask card vs USD cash for the balance.
+
+## 11 Dec - sent (George: one more beginner)
+Now 11: 5 OW beginners, 3 certified + George on boat package, 2 AOW. Accepted Alain's terms: invoice for 7 eLearning packages (5 OW + 2 AOW) paid upfront, balance on arrival; asked card vs USD cash. Said registration link + medical questionnaire go to the group today.
+
+## 11 Dec 09:41 - eLearning invoice R11918 (Elena, sales)
+5 x PADI OW eLearning USD 165 = 825; 2 x AOW eLearning USD 95 = 190; total USD 1,015 (pax "10+1"). eLearning packs sent to each student once payment and student info are received. Balance payable in cash on arrival (USD accepted; local ATMs give only small amounts of EGP). PADI e-materials 100% non-refundable. Payment details not copied here.
