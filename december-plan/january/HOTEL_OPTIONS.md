@@ -87,3 +87,6 @@ Thanked Aga for the free space; asked for an updated invoice with a single payme
 
 ## 12 Dec 05:36 - Aga
 Sent the full-payment link (same getpayin short link as the earlier deposit link) for EUR 2,530. Link not copied here.
+
+## 12 Dec 16:35 - PAID IN FULL
+GetPayIn receipt PAY-029498: CDC-26-1209 paid in full, EUR 2,530, by card. Nothing further due to Camel.
