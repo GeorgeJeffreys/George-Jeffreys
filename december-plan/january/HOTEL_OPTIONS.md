@@ -84,3 +84,6 @@ Now 11 (4 women, 7 men). Asked Aga to add a bed: triple / third bed in a twin id
 
 ## 11 Dec ~19:50 UTC - sent (George)
 Thanked Aga for the free space; asked for an updated invoice with a single payment link for the full EUR 2,530, to pay in full now.
+
+## 12 Dec 05:36 - Aga
+Sent the full-payment link (same getpayin short link as the earlier deposit link) for EUR 2,530. Link not copied here.

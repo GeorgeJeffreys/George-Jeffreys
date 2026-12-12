@@ -33,3 +33,6 @@ Asks George to fill in and return the attached registration sheet (per diver: ac
 
 ## 11 Dec ~19:50 UTC - sent (George)
 Thanked Alain for the complimentary package. Asked whether cash is the only option for the balance: happy to pay cash if best for them, but USD is hard to get in Sharm and difficult for the group to travel with; asked about bank transfer before arrival or card at the college. Said the registration sheet follows once everyone's details are in.
+
+## 12 Dec 09:04 - Alain on balance
+USD not obtainable in Sharm; ATMs give small EGP amounts. Cash is not the only option but preferred: would appreciate at least 50% of the balance in USD cash; the rest by card in GBP with a 3% processing fee. Asks course participants to complete the registration form ASAP and for the eLearning invoice to be paid so PADI codes can go out. No reply sent; plan to answer with the registration sheet.
