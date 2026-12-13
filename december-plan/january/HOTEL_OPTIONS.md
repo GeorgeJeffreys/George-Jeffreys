@@ -90,3 +90,6 @@ Sent the full-payment link (same getpayin short link as the earlier deposit link
 
 ## 12 Dec 16:35 - PAID IN FULL
 GetPayIn receipt PAY-029498: CDC-26-1209 paid in full, EUR 2,530, by card. Nothing further due to Camel.
+
+## 13 Dec - sent (George: one more certified woman)
+Now 12 (5 women, 7 men). Asked Aga to add one more room (single, or twin for single use), 3-8 Jan, breakfast + transfers; invoice for the extra room, George to pay on receipt. Note: Aga released the spare back-view rooms on 11 Dec, so availability not guaranteed.

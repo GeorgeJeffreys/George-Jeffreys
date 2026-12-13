@@ -36,3 +36,6 @@ Thanked Alain for the complimentary package. Asked whether cash is the only opti
 
 ## 12 Dec 09:04 - Alain on balance
 USD not obtainable in Sharm; ATMs give small EGP amounts. Cash is not the only option but preferred: would appreciate at least 50% of the balance in USD cash; the rest by card in GBP with a 3% processing fee. Asks course participants to complete the registration form ASAP and for the eLearning invoice to be paid so PADI codes can go out. No reply sent; plan to answer with the registration sheet.
+
+## 13 Dec - sent (George: one more certified diver)
+Now 12: 5 OW, 2 AOW, 4 certified + George on the boat package. Registration sheet and course registration forms to follow.
