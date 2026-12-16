@@ -39,3 +39,6 @@ USD not obtainable in Sharm; ATMs give small EGP amounts. Cash is not the only o
 
 ## 13 Dec - sent (George: one more certified diver)
 Now 12: 5 OW, 2 AOW, 4 certified + George on the boat package. Registration sheet and course registration forms to follow.
+
+## 16 Dec 17:37 - Alain chases
+Only Armaan Nathani and Aashna Goel have completed registration. Needs the remaining course participants to register and the eLearning invoice (R11918) paid; reminds that redeemed codes are non-refundable. Reply DRAFTED (not sent): payment transferred today + chasing registrations; to send only once George has actually paid.
