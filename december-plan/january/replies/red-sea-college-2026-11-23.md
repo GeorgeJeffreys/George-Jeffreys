@@ -42,3 +42,6 @@ Now 12: 5 OW, 2 AOW, 4 certified + George on the boat package. Registration shee
 
 ## 16 Dec 17:37 - Alain chases
 Only Armaan Nathani and Aashna Goel have completed registration. Needs the remaining course participants to register and the eLearning invoice (R11918) paid; reminds that redeemed codes are non-refundable. Reply DRAFTED (not sent): payment transferred today + chasing registrations; to send only once George has actually paid.
+
+## 17 Dec - sent (George)
+Told Alain: in Mexico leading the other trip; chasing the others to register; will transfer the eLearning payment as soon as possible; everyone to do eLearning over Christmas.
