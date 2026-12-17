@@ -96,3 +96,6 @@ Now 12 (5 women, 7 men). Asked Aga to add one more room (single, or twin for sin
 
 ## 14 Dec 08:21 - Aga: 12th person added
 Confirmed full payment received. Booking now 5 twins (3 pool view, 2 back view) + 2 singles (1 pool view, 1 back view), 3-8 Jan, breakfast, transfers. New total EUR 2,900; extra EUR 370 due via a new link in her email (not copied). Attached guest sheet to return at least 1 week before arrival (by ~27 Dec): last name and first name as in passport, room type, arrival and departure flight (time and number), DOB, passport number, nationality.
+
+## 16 Dec 23:01 - extra room PAID
+GetPayIn receipt PAY-029532 for the additional EUR 370. Camel now fully paid (EUR 2,900). Guest sheet still due ~27 Dec.
