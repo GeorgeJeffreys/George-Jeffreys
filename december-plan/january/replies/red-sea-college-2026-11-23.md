@@ -45,3 +45,6 @@ Only Armaan Nathani and Aashna Goel have completed registration. Needs the remai
 
 ## 17 Dec - sent (George)
 Told Alain: in Mexico leading the other trip; chasing the others to register; will transfer the eLearning payment as soon as possible; everyone to do eLearning over Christmas.
+
+## 18 Dec - sent (George)
+Asked Alain, as scoping only, whether the Thistlegorm is only available on Wednesday or could run for the certified divers on Thu 7 Jan.
