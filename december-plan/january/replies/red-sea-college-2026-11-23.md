@@ -48,3 +48,6 @@ Told Alain: in Mexico leading the other trip; chasing the others to register; wi
 
 ## 18 Dec - sent (George)
 Asked Alain, as scoping only, whether the Thistlegorm is only available on Wednesday or could run for the certified divers on Thu 7 Jan.
+
+## 19 Dec 12:18 - Tamer Abdelazim (Diving Ops Manager)
+Thistlegorm not restricted to Wednesday; Thu 7 Jan possible but confirmed only 2-3 days before departure, depending on availability. Requirements: AOW or higher, min 20 logged dives, no buoyancy problems; guide assesses each diver before the trip. Thu 7 kept as a possible option.
