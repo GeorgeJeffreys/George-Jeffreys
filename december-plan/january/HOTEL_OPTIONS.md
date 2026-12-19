@@ -99,3 +99,6 @@ Confirmed full payment received. Booking now 5 twins (3 pool view, 2 back view) 
 
 ## 16 Dec 23:01 - extra room PAID
 GetPayIn receipt PAY-029532 for the additional EUR 370. Camel now fully paid (EUR 2,900). Guest sheet still due ~27 Dec.
+
+## 19 Dec - Egypt diver sheet created
+Google Sheet "Sharm el-Sheikh Jan 2-8 DIVER LIST" (id 1T-IWI5dyFLeUQYPq6e44ivExGtHmWSpecfmrKZ8ZPig), same layout as the Cozumel sheet: about you (incl. passport name/number, DOB, nationality, WhatsApp), diving (cert, logged dives, last dive), flights, roommate, checklist (registration form, eLearning, medical, insurance), dietary/notes. Feeds both the Camel guest sheet and Alain's registration sheet. Not yet shared (contains passport numbers; George to decide).
