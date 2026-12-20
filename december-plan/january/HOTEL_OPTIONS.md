@@ -102,3 +102,6 @@ GetPayIn receipt PAY-029532 for the additional EUR 370. Camel now fully paid (EU
 
 ## 19 Dec - Egypt diver sheet created
 Google Sheet "Sharm el-Sheikh Jan 2-8 DIVER LIST" (id 1T-IWI5dyFLeUQYPq6e44ivExGtHmWSpecfmrKZ8ZPig), same layout as the Cozumel sheet: about you (incl. passport name/number, DOB, nationality, WhatsApp), diving (cert, logged dives, last dive), flights, roommate, checklist (registration form, eLearning, medical, insurance), dietary/notes. Feeds both the Camel guest sheet and Alain's registration sheet. Not yet shared (contains passport numbers; George to decide).
+
+## 20 Dec - sent (George: Iris, a woman, joins)
+Now 13 (6 women, 7 men). Asked Aga to change the women's single to a twin: 6 twins + 1 single, 3-8 Jan, breakfast, transfers; invoice for the difference; guest sheet to follow before the 27th. Iris added to the trip sheet.
