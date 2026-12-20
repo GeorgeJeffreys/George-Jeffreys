@@ -54,4 +54,6 @@ Thistlegorm not restricted to Wednesday; Thu 7 Jan possible but confirmed only 2
 
 ## 20 Dec - sent (George: new beginner Iris)
 Thanked Tamer for the Thistlegorm answer. Now 13 incl George: 6 OW, 2 AOW, 4 certified + George on boat package. Asked to add a 6th OW eLearning package and send an updated invoice; Iris to complete the registration form this week.
-- **20 Dec, Alain:** updated eLearning invoice R11918: 6 × PADI Open Water eLearning at $165 ($990) + 2 × AOW eLearning at $95 ($190) = **$1,180**, pax "12+1". Matches our numbers. Unpaid; George to transfer (bank details on the PDF only, not recorded here).
+
+## 20 Dec 15:54 - Alain (updated invoice)
+Updated eLearning invoice R11918: 6 × PADI Open Water eLearning at $165 ($990) + 2 × AOW eLearning at $95 ($190) = **$1,180**, pax "12+1". Matches our numbers. Unpaid; George to transfer (bank details on the PDF only, not recorded here).
