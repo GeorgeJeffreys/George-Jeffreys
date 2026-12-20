@@ -51,3 +51,6 @@ Asked Alain, as scoping only, whether the Thistlegorm is only available on Wedne
 
 ## 19 Dec 12:18 - Tamer Abdelazim (Diving Ops Manager)
 Thistlegorm not restricted to Wednesday; Thu 7 Jan possible but confirmed only 2-3 days before departure, depending on availability. Requirements: AOW or higher, min 20 logged dives, no buoyancy problems; guide assesses each diver before the trip. Thu 7 kept as a possible option.
+
+## 20 Dec - sent (George: new beginner Iris)
+Thanked Tamer for the Thistlegorm answer. Now 13 incl George: 6 OW, 2 AOW, 4 certified + George on boat package. Asked to add a 6th OW eLearning package and send an updated invoice; Iris to complete the registration form this week.
