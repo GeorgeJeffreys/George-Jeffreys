@@ -1,5 +1,12 @@
 # Scheduled routine — "Dive trips pipeline check-in"
 
+## CURRENT STATE (20 Dec 2026, overrides everything below)
+- Egypt (Sharm el-Sheikh, Sun 3 – Fri 8 Jan 2027) is the only live trip. RSDC (Alain, thread 1a0f4547d32792bd) and Camel Dive Club (Aga, thread 1a264316f1185107).
+- Cozumel is CLOSED (George, 20 Dec): do not review it, report on it, or check its DIVER LIST sheet. The Cozumel sections below are historical.
+- Thanksgiving is CANCELLED.
+- Each run: pull, Gmail newer_than:5h (13h after the overnight gap), Wise payments, Egypt sheet modifiedTime. "No change." when nothing happened.
+- Payment records by participant name are reported in the session only, never committed.
+
 Status from 23 Sep 2026 evening: fires INTO the main planning session (session_0169irXwrgR4zfoxWYodwM9b) four times a day, 08:00, 12:00, 16:00 and 20:00 Philadelphia time (cron `0 0,12,16,20 * * *` UTC). No email or push notifications: George reads updates in the session. The old fresh-session routine trig_01VjhzqZFLBuAb3E5cQaRP3a was deleted the same evening.
 
 ## Standing facts
