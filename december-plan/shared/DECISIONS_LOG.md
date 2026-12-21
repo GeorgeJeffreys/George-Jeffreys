@@ -68,3 +68,4 @@
 - 2026-11-17 (George): Egypt launched on CampusGroups. Cozumel eLearning invoice paid (USD 4,410). Doug and Alain told the same day.
 - 2026-11-18 (George, standing rule): one email per contact per round. Agree the position with George first, then send a single email. Never send a follow-up or addition to a contact the same day on the same subject unless George asks. Applies to operators, hotels and participants.
 - 2026-11-23 (George): Egypt rooms at Camel Dive Club & Boutique Hotel (rooms only, EUR 240 pp incl. transfers); diving stays with Red Sea Diving College.
+- 2026-12-21: Egypt Advanced Open Water add-on set at +USD 150 (fee USD 1,200 for a certified diver doing AOW), replacing the +395 posted on the flyer. Applies to both AOW students.
