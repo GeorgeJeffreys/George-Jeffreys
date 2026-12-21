@@ -105,3 +105,6 @@ Google Sheet "Sharm el-Sheikh Jan 2-8 DIVER LIST" (id 1T-IWI5dyFLeUQYPq6e44ivExG
 
 ## 20 Dec - sent (George: Iris, a woman, joins)
 Now 13 (6 women, 7 men). Asked Aga to change the women's single to a twin: 6 twins + 1 single, 3-8 Jan, breakfast, transfers; invoice for the difference; guest sheet to follow before the 27th. Iris added to the trip sheet.
+
+## 21 Dec 09:42 - Aga
+Confirmed the €370 payment of 16 Dec. Asks whether the single being changed to a twin is pool view or back view. Reply drafted for George (the room added 14 Dec; either view fine).
