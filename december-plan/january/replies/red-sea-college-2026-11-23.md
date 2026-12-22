@@ -63,3 +63,6 @@ Told Alain (reply-all) that George has paid the $1,180 for R11918 by bank transf
 
 ## 22 Dec 08:28 - Alain
 Payment of R11918 received. Asks George to complete the group registration sheet (6 OW, 2 AOW, 4 certified boat package rows; surname, first name, nationality, passport, DOB, email, WhatsApp, certification, logged dives, last dive).
+
+## 22 Dec 13:08 - Elena (sales@) booking confirmation
+WHARTON OUTDOORS CLUB, 12 pax + 1 group leader, start 4 Jan 2027. 6 x PADI OW at $445; 2 x AOW at $395; 4 x certified 3 days / 6 dives at $325 (boat fees, lunch, drinks, environmental fee). Full gear rental for certified divers incl. computer $35 pp/day. George: diving and gear free, pays lunch/drinks $33 + environmental $23 = $56. Optional: 3rd dive $28; Thistlegorm +$160 (AOW, 20+ dives); Thursday morning boat 2 dives $100 pp. Deposit $1,180 (R11918) received. Balance in cash at the dive centre (GBP, EUR or USD); card +3%. No balance figure stated: courses and packages $4,760 less $1,180 = $3,580, plus George's $56, rental and add-ons. Cancellation: <7 days EUR 10 pp (e-materials 100%); same day / after 3pm the day before / no-show 100%. RSDC WhatsApp +20 128 4444772. George replied 14:16 with his WhatsApp number.
