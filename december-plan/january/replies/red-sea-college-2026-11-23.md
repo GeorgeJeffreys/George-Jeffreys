@@ -60,3 +60,6 @@ Updated eLearning invoice R11918: 6 × PADI Open Water eLearning at $165 ($990) 
 
 ## 21 Dec - sent (George: paid)
 Told Alain (reply-all) that George has paid the $1,180 for R11918 by bank transfer; AOW students are Sabrina and Esha; eLearning over Christmas. Balance for the courses and boat diving is still due on arrival.
+
+## 22 Dec 08:28 - Alain
+Payment of R11918 received. Asks George to complete the group registration sheet (6 OW, 2 AOW, 4 certified boat package rows; surname, first name, nationality, passport, DOB, email, WhatsApp, certification, logged dives, last dive).

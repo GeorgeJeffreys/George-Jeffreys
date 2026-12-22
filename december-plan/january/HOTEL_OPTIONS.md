@@ -108,3 +108,6 @@ Now 13 (6 women, 7 men). Asked Aga to change the women's single to a twin: 6 twi
 
 ## 21 Dec 09:42 - Aga
 Confirmed the €370 payment of 16 Dec. Asks whether the single being changed to a twin is pool view or back view. Reply drafted for George (the room added 14 Dec; either view fine).
+
+## 22 Dec 09:05 - Aga
+Changed the extra single to a twin: 6 twins + 1 single, 13 guests, CDC-26-1209. Total EUR 3,010; extra EUR 110 via new payment link, due 24 Dec. Guest sheet now due 24 Dec (not 27th). Sheet rows: 3 twin pool view, 3 twin back view, 1 single pool view; columns last/first name as passport, room type, arrival and departure flight (time + number), DOB, passport no., nationality.
