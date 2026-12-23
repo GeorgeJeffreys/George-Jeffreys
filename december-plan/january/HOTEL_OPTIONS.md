@@ -111,3 +111,6 @@ Confirmed the €370 payment of 16 Dec. Asks whether the single being changed to
 
 ## 22 Dec 09:05 - Aga
 Changed the extra single to a twin: 6 twins + 1 single, 13 guests, CDC-26-1209. Total EUR 3,010; extra EUR 110 via new payment link, due 24 Dec. Guest sheet now due 24 Dec (not 27th). Sheet rows: 3 twin pool view, 3 twin back view, 1 single pool view; columns last/first name as passport, room type, arrival and departure flight (time + number), DOB, passport no., nationality.
+
+## 23 Dec - sent to Aga, George's instruction
+Sent the guest list filled with what we have (rooms: 3 pool-view twins for the women, 3 back-view twins for the men, pool-view single for George); missing passports and flights to follow; men may swap pairings. Flagged transfers: Iris lands 04:00 Sun 3 Jan (TK698); Aashna departs 01:50 Sat 9 Jan (PC7333), pickup late on the 8th. EUR 110 still to pay by 24 Dec. (Personal data kept out of the repo.)

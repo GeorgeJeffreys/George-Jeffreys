@@ -75,3 +75,6 @@ Reply-all to Alain: George plans Advanced Nitrox + Deco Procedures with Andy Auc
 
 ## 23 Dec 15:39 - Alain
 ANDP with Andy is no problem; RSDC has worked with Andy for years. Andy and Tamer to coordinate everything (incl. Thursday). Asks George to reply to Elena's student-list email: she is worried about sending the wrong PADI codes.
+
+## 23 Dec - sent to Elena (cc Alain), George's instruction
+Confirmed the student list (6 OW, 2 AOW, 4 certified boat package: Brett, Armaan, Camilla, Esteban; George not on the package, doing ANDP). Vamshi, Alexander and Esha still to register; George has chased them. Attached the group registration sheet filled with what we have; missing details to follow. (Personal data kept out of the repo.)
