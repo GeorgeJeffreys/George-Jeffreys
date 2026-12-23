@@ -7,3 +7,4 @@
 
 ## 23 Dec - Andy's final quote (via George, WhatsApp)
 Advanced Nitrox + Decompression Procedures, 4 days: EUR 725 + 14% VAT (826.50); certification EUR 35 x 2; eLearning EUR 45 x 2; lunch EUR 10/day x 3; National Park EUR 7/day; jetty EUR 5/day; Thistlegorm EUR 155 + VAT (176.70). Andy: no drysuit (too much at once); wear own wetsuit with a second layer on top. Plan: final day on the Thistlegorm alongside RSDC if possible. Estimated total about EUR 1,230 (about USD 1,440). Not booked; George's decision.
+- 23 Dec: asked Alain (reply-all) whether George and Andy can join RSDC's Thursday Thistlegorm boat; George drops the group leader package.

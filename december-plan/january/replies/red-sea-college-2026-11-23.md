@@ -69,3 +69,6 @@ WHARTON OUTDOORS CLUB, 12 pax + 1 group leader, start 4 Jan 2027. 6 x PADI OW at
 
 ## 23 Dec 09:41 - Elena (sales@)
 Sending PADI eLearning materials, but registrations received only for 4 OW + 1 AOW; still missing 2 OW + 1 AOW. Certified divers: awaiting the file. Reply drafted for George naming the three still to register.
+
+## 23 Dec - sent (George: tec plan)
+Reply-all to Alain: George plans Advanced Nitrox + Deco Procedures with Andy Auckland (Circle Divers) Mon-Wed; group on their courses, so George not needed on the fun diver boat; on Thursday Andy and George would book onto RSDC's Thistlegorm boat so the group stays together; George would not need the group leader diving package. Asked whether this works.
