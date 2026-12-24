@@ -114,3 +114,6 @@ Changed the extra single to a twin: 6 twins + 1 single, 13 guests, CDC-26-1209. 
 
 ## 23 Dec - sent to Aga, George's instruction
 Sent the guest list filled with what we have (rooms: 3 pool-view twins for the women, 3 back-view twins for the men, pool-view single for George); missing passports and flights to follow; men may swap pairings. Flagged transfers: Iris lands 04:00 Sun 3 Jan (TK698); Aashna departs 01:50 Sat 9 Jan (PC7333), pickup late on the 8th. EUR 110 still to pay by 24 Dec. (Personal data kept out of the repo.)
+
+- 24 Dec 08:15 UTC, Aga: thanks for the guest list; all missing details needed by 27 Dec at the latest. Iris will be collected as scheduled but standard check-in is 14:00 (she lands 04:00). Aashna's departure noted.
+- 24 Dec 08:41 UTC: George paid the EUR 110 balance (receipt PAY-029614). Booking CDC-26-1209 now fully paid, EUR 3,010.
