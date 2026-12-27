@@ -80,3 +80,5 @@ ANDP with Andy is no problem; RSDC has worked with Andy for years. Andy and Tame
 Confirmed the student list (6 OW, 2 AOW, 4 certified boat package: Brett, Armaan, Camilla, Esteban; George not on the package, doing ANDP). Vamshi, Alexander and Esha still to register; George has chased them. Attached the group registration sheet filled with what we have; missing details to follow. (Personal data kept out of the repo.)
 
 - 24 Dec 09:24 UTC, Elena: PADI e-learning materials sent to Cameron, Seunga (Iris), Aashna, Kamilah, Sabrina and Esha; students told by WhatsApp to check email. Still to come: Vamshi and Alexander (registration forms outstanding).
+
+- 27 Dec: George asked Alain (reply-all, Tamer/Kerry/sales cc) whether an Open Water student could also do Advanced Open Water in the week, with the Open Water compressed into mornings and afternoons at the start and the decision taken after the first day's diving. Asked if it's viable to offer the group, the extra cost, and the latest point to decide.
