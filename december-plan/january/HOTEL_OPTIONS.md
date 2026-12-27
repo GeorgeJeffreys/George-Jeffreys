@@ -118,3 +118,4 @@ Sent the guest list filled with what we have (rooms: 3 pool-view twins for the w
 - 24 Dec 08:15 UTC, Aga: thanks for the guest list; all missing details needed by 27 Dec at the latest. Iris will be collected as scheduled but standard check-in is 14:00 (she lands 04:00). Aashna's departure noted.
 - 24 Dec 08:41 UTC: George paid the EUR 110 balance (receipt PAY-029614). Booking CDC-26-1209 now fully paid, EUR 3,010.
 - 26 Dec 17:31 UTC: George sent Aga the updated guest list (adds Esha's details and arrival, Brett's arrival, Sabrina's departure); rest promised by Monday 28 Dec.
+- 27 Dec 08:55 UTC, Aga: thanks for the update and payment; remaining passport details, DOBs, nationalities and flights needed by Mon 28 Dec at the latest.
