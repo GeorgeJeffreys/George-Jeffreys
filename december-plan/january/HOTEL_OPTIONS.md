@@ -119,3 +119,4 @@ Sent the guest list filled with what we have (rooms: 3 pool-view twins for the w
 - 24 Dec 08:41 UTC: George paid the EUR 110 balance (receipt PAY-029614). Booking CDC-26-1209 now fully paid, EUR 3,010.
 - 26 Dec 17:31 UTC: George sent Aga the updated guest list (adds Esha's details and arrival, Brett's arrival, Sabrina's departure); rest promised by Monday 28 Dec.
 - 27 Dec 08:55 UTC, Aga: thanks for the update and payment; remaining passport details, DOBs, nationalities and flights needed by Mon 28 Dec at the latest.
+- 28 Dec 18:22 UTC: George sent Aga the updated guest list (adds Camilla and Vamshi, flags Camilla's 23:30 arrival and a dietary note). Still to send: Alexander's passport/DOB, Kamilah and Esteban, and remaining flights.
