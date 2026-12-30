@@ -122,3 +122,4 @@ Sent the guest list filled with what we have (rooms: 3 pool-view twins for the w
 - 28 Dec 18:22 UTC: George sent Aga the updated guest list (adds Camilla and Vamshi, flags Camilla's 23:30 arrival and a dietary note). Still to send: Alexander's passport/DOB, Kamilah and Esteban, and remaining flights.
 - 29 Dec 05:43 UTC, Aga: noted Camilla's late arrival and dietary note (restaurant informed). Delay is now limiting transfer planning over New Year; needs the remaining FLIGHT details by end of 29 Dec at the latest, even if passports/DOBs/nationalities are still pending.
 - 29 Dec 21:29: Esteban's row completed on the sheet (arrival and departure flights in). Reply to Aga redrafted for George with the updated guest list; not sent.
+- 30 Dec 07:17: Vamshi's departure added to sheet (Sat 9 Jan, after the booking ends; extra night of 8 Jan needed - George to decide). Aga reply redrafted with updated list; still not sent.
