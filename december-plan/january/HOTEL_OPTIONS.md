@@ -124,3 +124,4 @@ Sent the guest list filled with what we have (rooms: 3 pool-view twins for the w
 - 29 Dec 21:29: Esteban's row completed on the sheet (arrival and departure flights in). Reply to Aga redrafted for George with the updated guest list; not sent.
 - 30 Dec 07:17: Vamshi's departure added to sheet (Sat 9 Jan, after the booking ends; extra night of 8 Jan needed - George to decide). Aga reply redrafted with updated list; still not sent.
 - 30 Dec 17:54: George sent the updated list to Aga (Esteban, Vamshi's Sat 9 departure + extra-night price question, Alex's passport). Awaiting her reply.
+- 31 Dec 12:08, Aga: Vamshi's extra night to 9 Jan OK at the single rate, payable by him at reception. Rooming list and known flights passed to reception. Aga out until 3 Jan; Tatiana covers 2 Jan but airport pick-ups NOT guaranteed for guests without arrival flights (Kamilah, Alex). Missing departure flights can be given to reception on arrival.
