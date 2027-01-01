@@ -10,3 +10,4 @@ Advanced Nitrox + Decompression Procedures, 4 days: EUR 725 + 14% VAT (826.50); 
 - 23 Dec: asked Alain (reply-all) whether George and Andy can join RSDC's Thursday Thistlegorm boat; George drops the group leader package.
 - 23 Dec 15:39: Alain approved; Andy and Tamer to coordinate (incl. Thursday Thistlegorm).
 - 29 Dec: George sent Andy EUR 90 by PayPal (likely the 2 x EUR 45 e-learnings).
+- 1 Jan: George completed the TDI Advanced Nitrox online theory.

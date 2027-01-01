@@ -83,3 +83,4 @@ Confirmed the student list (6 OW, 2 AOW, 4 certified boat package: Brett, Armaan
 
 - 27 Dec: George asked Alain (reply-all, Tamer/Kerry/sales cc) whether an Open Water student could also do Advanced Open Water in the week, with the Open Water compressed into mornings and afternoons at the start and the decision taken after the first day's diving. Asked if it's viable to offer the group, the extra cost, and the latest point to decide.
 - 27 Dec 10:45 UTC, Alain: his team is already talking to the student directly on WhatsApp. Open Water in two days only works one-to-one with a private instructor; a group needs three days, especially as several haven't registered or done eLearning. So the compressed OW + AOW is not a group option.
+- 1 Jan 13:51: George sent Elena (cc Alain) the updated registration sheet (all details except Kamilah's passport/DOB). RSDC's 1 Jan status list: theory not started for most students; Alex's RSDC registration not received.
